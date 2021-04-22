@@ -7,4 +7,4 @@ Scrum Master Responsibilities:
    * Facilitate sprint, organize meetings, delegate
      * Delegate meetings during bi-weekly meetings
      * Agenda set by scrum master
-    
+     * Still need to be writing code 
