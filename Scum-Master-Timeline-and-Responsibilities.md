@@ -1,10 +1,10 @@
-## Scrum Master
-#Timeline:
+# Scrum Master
+### Timeline:
 Weeks 5/6: Brendan
 Weeks 7/8: Mike 
 Weeks 9/10: Jonathan 
 
-#Scrum Master Responsibilities:
+### Scrum Master Responsibilities:
    * Facilitate sprint, organize meetings, delegate
      * Delegate meetings during bi-weekly meetings
      * Agenda set by scrum master
