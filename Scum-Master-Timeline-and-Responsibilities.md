@@ -1,4 +1,4 @@
-# Scrum Master
+# Scrum Master Layout
 ### Schedule:
 Weeks 5/6: Brendan
 
