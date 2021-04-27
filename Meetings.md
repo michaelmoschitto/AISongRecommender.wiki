@@ -21,6 +21,7 @@ Michael Moschitto
 4. To assign these tasks to different team members we have reviewed each members strengths/weaknesses. Jonathan and Michael are both Computer Science majors so they will be handling tasks related to research / set up of Spotify API. Brendan will be handing tasks that are related to initial data cleaning / graphing.
 5. Brendan's tasks are reliant on the completion of tasks by Michael and Jonathan, which is important to be aware of for the sprint.
 6. While discussing tasks related to storing data we've decided that we should not create an SQL database, but rather just keep our data in a CSV file
+7. The GitHub link is now ready to be submitted and everyone is on the same page with tasks.
 
 
 
