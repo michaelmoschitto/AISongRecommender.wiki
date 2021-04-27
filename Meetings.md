@@ -1,4 +1,4 @@
-# Meeting 1 (4/27):
+# Meeting 1 (4/27), @ 12 PM:
 Scrum master: Brendan
 
 ### Agenda:
@@ -15,10 +15,10 @@ Brendan Corr
 Michael Moschitto
 
 ### Notes:
-* We've established that the optimal use for our prediction model will involve allowing a user to directly link to their personal Spotify
-* We have created a backlog of ~30 issues 
-* Of these issues we have placed all set-up related tasks into the first sprint
-* 
+1. We've established that the optimal use for our prediction model will involve allowing a user to directly link to their personal Spotify
+2. Created a backlog of ~30 issues 
+3.  Of these issues we have placed all set-up related tasks into the first sprint
+
 
 
 
