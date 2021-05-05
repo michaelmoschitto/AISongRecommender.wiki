@@ -25,6 +25,31 @@ Michael Moschitto
 
 
 
+# Meeting 2 (5/4), @ 12 PM:
+Scrum master: Brendan
+
+### Agenda:
+* check in on progress of everyone's tasks
+* Identify any projected problems or changes original plan
+* work on troubling tasks together
+* make sure everyone is clear on what should be done by the end of the week
+
+
+### Attendees:
+Jonathan Wallach 
+
+Brendan Corr 
+
+Michael Moschitto (note taker)
+
+
+### Notes
+1. Mike was able to finish up the ground work for much of the data pulling and spotipy API
+2. Everything looks set up on our git hub and everyone on the same page on pulling/pushing to git hub
+3. Figure out how to work in the genre of the song since it is not readily available on spotipy
+4. Johnathan took over task to figure that out while Mike and Brendan continue to work on visualizations and analysis of data
+5. Next steps to finish up the data exploration and make sure data is all in correct format for modeling
+6. If get that far, start to build model
 
 
 
