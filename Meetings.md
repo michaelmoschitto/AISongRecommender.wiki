@@ -55,6 +55,7 @@ Michael Moschitto (note taker)
 
 ### Agenda: 
 * Review current state of project
+* Establish plan for moving forward
 
 
 ### Attendees:
