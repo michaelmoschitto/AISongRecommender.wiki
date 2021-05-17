@@ -51,7 +51,7 @@ Michael Moschitto (note taker)
 5. Next steps to finish up the data exploration and make sure data is all in correct format for modeling
 6. If get that far, start to build model
 
-#Meeting 3 (5/16) @ 5:30 PM
+# Meeting 3 (5/16) @ 5:30 PM
 
 ### Agenda: 
 * Review current state of project
