@@ -156,6 +156,21 @@ there are varying levels of each mood
 of each mood the song fit so that we can figure out which songs
 are the 'most' of their mood
 
+# Meeting 8 (5/30) @1:30 PM
+
+### Agenda: 
+* Go over roles for final project
+
+
+### Attendees:
+Jonathan Wallach (Note Taker)
+
+Brendan Corr 
+
+Michael Moschitto
+
+### Notes:
+1. 
 
 
 
