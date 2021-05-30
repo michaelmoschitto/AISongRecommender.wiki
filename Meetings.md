@@ -170,7 +170,24 @@ Brendan Corr
 Michael Moschitto
 
 ### Notes:
-1. 
+How are we going to format final report? 
+  * Medium article, discussing findings and methods, but with 
+      larger emphasis on proposal for future work w/ callouts
+
+Michael: 
+  * Format the notebook / python files
+  * write about classifier / data eng
+  * Challenges with model accuracy, getting our own data 
+
+Jonathan: 
+  * Future work and how we use turn this into a web/mobile application (why we didn't get to that)
+  * Preliminary results and discussion of what they mean within context 
+
+Brendan: 
+  * Visualization and initial data exploration
+  * Explain why we believe our training set is valid (GIGO)
+  * Why we chose the classifiers we did <-- use stats 
+  * DO STATS
 
 
 
