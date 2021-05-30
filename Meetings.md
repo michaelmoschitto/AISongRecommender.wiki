@@ -72,6 +72,71 @@ Michael Moschitto
 4. Going to look into training a neural network to see if we can beat the accuracy of the random forest model
 5. It may be too difficult to add a recommended playlist directly to a user's playlist, so we may just have to output the songs to our UI
 
+# Meeting 4 (5/20) @1:00 PM
+
+### Agenda: 
+* Discuss challenges with neural network
+* Discuss goal for final deliverable
+
+### Attendees:
+Jonathan Wallach (Note Taker)
+
+Brendan Corr 
+
+Michael Moschitto
+
+### Notes:
+1. Original neural network is around 72% accuracy
+2. Struggles with indexing predictions
+3. Need a way for user to interact with what we create
+so that they can gather their song recommendations
+4. Still thinking a website is possible
+
+
+# Meeting 5 (5/25) @3:00 PM
+
+### Agenda: 
+* Update on plan for final deliverable
+
+### Attendees:
+Jonathan Wallach (Note Taker)
+
+Brendan Corr 
+
+Michael Moschitto
+
+### Notes:
+1. There's a lot going on with lab/assignment deadlines and 
+lots of remaining work to do for the write ups for the project
+2. As a result we may not be able to do the website
+3. Instead of website we can make a terminal interface
+4. Users can enter the mood they would like and we can output a 
+list of songs.
+
+
+# Meeting 6 (5/29) @1:00 PM
+
+### Agenda: 
+* Go over current state of neural network
+* Come up with a plan for handling which songs 
+we will choose to recommend 
+
+
+### Attendees:
+Jonathan Wallach (Note Taker)
+
+Brendan Corr 
+
+Michael Moschitto
+
+### Notes:
+1. Got neural network accuracy to 77%
+2. Even if a song has been identified as a certain mood,
+there are varying levels of each mood
+3. To handle this we can make our model output what percentage
+of each mood the song fit so that we can figure out which songs
+are the 'most' of their mood
+
 
 
 
