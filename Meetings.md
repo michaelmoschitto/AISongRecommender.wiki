@@ -113,8 +113,27 @@ lots of remaining work to do for the write ups for the project
 4. Users can enter the mood they would like and we can output a 
 list of songs.
 
+# Meeting 6 (5/27) @2:00 PM
 
-# Meeting 6 (5/29) @1:00 PM
+### Agenda: 
+* Figure out what to do with neural network results
+
+### Attendees:
+Jonathan Wallach (Note Taker)
+
+Brendan Corr 
+
+Michael Moschitto
+
+### Notes:
+1. Our accuracy is not exactly as high as we'd like it to be 
+2. Unfortunately not sure if we're realistically gonna be able to get it much higher 
+3. This is because there is a lot of overlap in features for the different moods
+4. Listened to some songs to see how they were sounding
+5. Happy with state, think we're content with the state of predictions
+
+
+# Meeting 7 (5/29) @1:00 PM
 
 ### Agenda: 
 * Go over current state of neural network
