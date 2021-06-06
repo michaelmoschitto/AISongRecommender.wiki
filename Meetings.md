@@ -53,6 +53,8 @@ Michael Moschitto (note taker)
 
 # Meeting 3 (5/16) @ 5:30 PM
 
+Scrum master: Michael Moschitto
+
 ### Agenda: 
 * Review current state of project
 * Establish plan for moving forward
@@ -74,6 +76,8 @@ Michael Moschitto
 
 # Meeting 4 (5/20) @1:00 PM
 
+Scrum master: Michael Moschitto
+
 ### Agenda: 
 * Discuss challenges with neural network
 * Discuss goal for final deliverable
@@ -94,6 +98,8 @@ so that they can gather their song recommendations
 
 
 # Meeting 5 (5/25) @3:00 PM
+
+Scrum master: Jonathan Wallach
 
 ### Agenda: 
 * Update on plan for final deliverable
@@ -135,6 +141,8 @@ Michael Moschitto
 
 # Meeting 7 (5/29) @1:00 PM
 
+Scrum master: Jonathan Wallach
+
 ### Agenda: 
 * Go over current state of neural network
 * Come up with a plan for handling which songs 
@@ -157,6 +165,8 @@ of each mood the song fit so that we can figure out which songs
 are the 'most' of their mood
 
 # Meeting 8 (5/30) @1:30 PM
+
+Scrum master: Jonathan Wallach
 
 ### Agenda: 
 * Go over roles for final project
